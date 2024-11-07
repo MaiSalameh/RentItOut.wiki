@@ -5,8 +5,10 @@ RentItOut was developed with a strong emphasis on creating a well-structured, ma
 To enhance functionality and provide a dynamic user experience, RentItOut integrates external APIs, such as fetching nearby pickup locations, enabling users to interact with location-based services seamlessly.
 For database management, the project combines the strengths of Sequelize ORM—allowing straightforward model definitions and associations—with the flexibility of raw SQL queries. This approach offers both ease of use and precise control over data handling, ensuring high performance where needed. This documentation provides an in-depth look into the project structure, design decisions, and how Sequelize and SQL are utilized to maintain an optimized, robust codebase.
 
-**# Project Structure**
+# ** Project Structure**
+
 ![image](https://github.com/user-attachments/assets/ba2790ea-8d26-4fd0-8f75-ce806665a619)
+
 The RentItOut project is organized into a modular file structure to ensure clarity, maintainability, and scalability. Below is an overview of the main directories and files:
 •	controllers/: This folder contains all the controllers for handling the application's business logic. Each controller is responsible for a specific set of functionalities, such as managing items, handling deliveries, or processing rentals.
 •	db_associations/: Defines associations and relationships between different models. This helps in establishing clear connections among various data entities, enhancing the consistency and integrity of data operations.
