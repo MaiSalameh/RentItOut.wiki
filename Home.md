@@ -33,3 +33,6 @@ The RentItOut project is organized into a modular file structure to ensure clari
 •	package.json and package-lock.json: These files define the project’s dependencies, scripts, and metadata, ensuring consistent development and deployment environments.
 
 This structure facilitates a clean, organized, and scalable codebase, supporting both ease of development and future expansion of RentItOut.
+
+# Database Design
+![image](https://scontent.fjrs2-2.fna.fbcdn.net/v/t1.15752-9/462562006_876492844594278_1163457507881196526_n.png?_nc_cat=106&ccb=1-7&_nc_sid=9f807c&_nc_ohc=qOQOiWkTVoUQ7kNvgFcL-Me&_nc_zt=23&_nc_ht=scontent.fjrs2-2.fna&oh=03_Q7cD1QEtUpAr04M0IzUEqqoOdk9F26_H5_rV4btRf1K01k_Aqg&oe=6755507B)
